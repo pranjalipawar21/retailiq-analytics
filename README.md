@@ -280,11 +280,4 @@ All routes except `/api/auth/*` require `Authorization: Bearer <token>` header.
 
 ---
 
-## 📄 Resume Bullets
 
-> Copy these for your resume:
-
-- Developed a full-stack Business Intelligence platform with interactive executive dashboards, KPI monitoring, and SQL-powered sales analytics using React.js, Node.js, Express.js, and MySQL.
-- Implemented Power BI-inspired reporting workflows including CSV ingestion, data quality scoring, Power Query-style column transformations, and dynamic visualization dashboards for sales and customer trend analysis.
-- Engineered RESTful API with 15+ analytics endpoints using advanced SQL (GROUP BY, HAVING, JOINS, RANK() OVER window functions), exportable CSV reports, and JWT-based role access control.
-- Built customer segmentation module (Champions/Loyal/At-Risk/Dormant/New) with CLV tracking, churn analysis, and acquisition trend visualization using Chart.js.
